@@ -1,3 +1,7 @@
+- Created by **Ibrahim Qandeel**.
+- My **protfolio** : https://ibrahim-dev-portfolio.netlify.app
+- My **linkedIn** : https://www.linkedin.com/in/ibrahimqandeel
+
 # Spring Boot eCommerce Project
 
 A minimal eCommerce REST API built with Spring Boot 3, featuring JWT cookie-based authentication, role-based access (USER, SELLER, ADMIN), product & category management, cart, orders, and address handling. Uses an in‑memory H2 database by default for easy local start.
@@ -67,7 +71,7 @@ Use the Authorize button (Bearer) with a token if you adapt endpoints to header-
 
 ## Notes / Next Steps
 - Consider moving from cookie JWT to header JWT for easier Swagger try-out.
-- Add rate limiting & refresh tokens for production.
-- Add integration tests for security boundaries.
+
+### please contact me on LinkedIn if you have any suggestions : https://www.linkedin.com/in/ibrahimqandeel
 
 Enjoy exploring the API!
